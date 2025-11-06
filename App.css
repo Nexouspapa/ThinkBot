@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(270deg, #1f0030, #3d0066, #6600cc, #1f0030);
+  background-size: 800% 800%;
+  animation: backgroundAnimation 20s ease infinite;
+  color: white;
+}
+
+@keyframes backgroundAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.app {
+  text-align: center;
+  padding: 30px;
+}
+
+button {
+  background-color: #6600cc;
+  border: none;
+  border-radius: 20px;
+  color: white;
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #9900ff;
+  transform: scale(1.1);
+}
+
+.avatar-card img {
+  border-radius: 50%;
+  border: 3px solid #fff;
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+  transition: transform 0.3s ease;
+}
+
+.avatar-card:hover img {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.option-btn {
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 15px;
+  background: #220033;
+  color: white;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.option-btn.correct {
+  background: #00cc66;
+}
+
+.option-btn.wrong {
+  background: #cc0033;
+}
+
+
+

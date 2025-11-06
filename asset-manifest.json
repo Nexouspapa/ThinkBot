@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.27735767.css",
+    "main.js": "/static/js/main.a5638509.js",
+    "static/media/background-music.mp3": "/static/media/background-music.4968fd924a80e596b861.mp3",
+    "index.html": "/index.html",
+    "main.27735767.css.map": "/static/css/main.27735767.css.map",
+    "main.a5638509.js.map": "/static/js/main.a5638509.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.27735767.css",
+    "static/js/main.a5638509.js"
+  ]
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "question": "Who is known as the King of Bollywood?",
+    "options": ["Amitabh Bachchan", "Shah Rukh Khan", "Salman Khan", "Aamir Khan"],
+    "answer": "Shah Rukh Khan"
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Earth", "Jupiter", "Mars", "Venus"],
+    "answer": "Mars"
+  },
+  {
+    "question": "What is the capital of France?",
+    "options": ["Berlin", "Paris", "Rome", "London"],
+    "answer": "Paris"
+  },
+  {
+    "question": "Which is the largest ocean on Earth?",
+    "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+    "answer": "Pacific"
+  },
+  {
+    "question": "Which language is used to style web pages?",
+    "options": ["HTML", "Python", "CSS", "Java"],
+    "answer": "CSS"
+  },
+  {
+    "question": "Which instrument has keys, pedals and strings?",
+    "options": ["Violin", "Piano", "Guitar", "Flute"],
+    "answer": "Piano"
+  },
+  {
+    "question": "What gas do plants absorb from the atmosphere?",
+    "options": ["Oxygen", "Hydrogen", "Carbon Dioxide", "Nitrogen"],
+    "answer": "Carbon Dioxide"
+  },
+  {
+    "question": "Which continent is known as the Dark Continent?",
+    "options": ["Asia", "Africa", "Australia", "Europe"],
+    "answer": "Africa"
+  },
+  {
+    "question": "What is the hardest substance in the human body?",
+    "options": ["Bone", "Tooth enamel", "Hair", "Nail"],
+    "answer": "Tooth enamel"
+  },
+  {
+    "question": "Who invented the light bulb?",
+    "options": ["Edison", "Newton", "Einstein", "Tesla"],
+    "answer": "Edison"
+  }
+]
+
+
